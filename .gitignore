@@ -1,0 +1,101 @@
+# ==========================================
+# THE HANUDHARAA - GITIGNORE
+# ==========================================
+
+# Sensitive credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+auth.json
+credentials.json
+secrets.json
+.npmrc
+
+# WordPress - separate application
+/blog/
+wp-config.php
+
+# Production server configuration
+.htaccess
+.user.ini
+php.ini
+.ftpquota
+/.well-known/
+/cgi-bin/
+
+# Operating system files
+.DS_Store
+__MACOSX/
+._*
+Thumbs.db
+Desktop.ini
+
+# Archives and compressed files
+*.[zZ][iI][pP]
+*.tar
+*.tar.gz
+*.tgz
+*.rar
+*.7z
+
+# Large media and documents
+*.[mM][pP]4
+*.[pP][dD][fF]
+*.mov
+*.avi
+*.mkv
+
+# Temporary files and backups
+/temp/
+/tmp/
+/backup/
+/backups/
+*.bak
+*.backup
+*.old
+*.tmp
+
+# Database files
+*.sql
+*.sql.gz
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
+
+# Server logs
+*.log
+error_log
+error_log.*
+
+# Dependencies
+/vendor/
+/node_modules/
+
+# Laravel - future migration
+/public/storage
+/public/hot
+/public/build/
+/storage/*.key
+/storage/logs/*.log
+/storage/framework/cache/data/
+/storage/framework/sessions/*
+!/storage/framework/sessions/.gitignore
+/storage/framework/views/*
+!/storage/framework/views/.gitignore
+/bootstrap/cache/*.php
+
+# IDE and editor files
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Testing files
+.phpunit.result.cache
+.phpunit.cache/
+coverage/
