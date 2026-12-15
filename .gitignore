@@ -1,0 +1,52 @@
+/vendor/
+/node_modules/
+/public/storage
+/public/hot
+/storage/*.key
+/bootstrap/cache/*.php
+.env
+.env.backup
+.phpunit.result.cache
+Homestead.json
+Homestead.yaml
+npm-debug.log
+yarn-error.log
+*.pyc
+__pycache__
+.local
+*.sql
+*.sqlite
+.DS_Store
+Thumbs.db
+*.log
+
+# WordPress (separate app - do not commit)
+/blog/
+wp-config.php
+
+# Server config (do not commit)
+.htaccess
+.user.ini
+.php.ini
+/.well-known/
+
+# macOS junk
+/__MACOSX/
+
+# Backup archives
+*.zip
+assets.zip
+assets/img.zip
+
+# Large binaries - use Git LFS or external storage
+*.mp4
+*.pdf
+
+# Temp/staging
+/temp/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
