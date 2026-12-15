@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Terms & Conditions | The Hanudharaa</title>
+  <meta name="description" content="Terms and Conditions for The Hanudharaa. Please read our guidelines, disclaimers, and legal frameworks carefully.">
+  <link rel="icon" type="image/x-icon" href="assets/img/favicon-32x32.png">
+  <link rel="canonical" href="https://thehanudharaa.com/terms-and-conditions" />
+  <meta name="robots" content="index, follow">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baskervville:ital,wght@0,400..700;1,400..700&family=Inter:wght@300;400;500;600;700&family=Marcellus&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <meta name="google-site-verification" content="5nN_NxMnQ4BwU--0eWn6wHqiH2923lLZjUKgKDwbXQw" />
+  
+  <!-- Google Analytics Tag -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-2CCZH40006"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-2CCZH40006');
+  </script>
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --bg: #0e241d; --bg2: #0a1c16; --bg3: #112b22;
+      --gold1: #c9a84c; --gold2: #f0d080; --gold3: #e8c060;
+      --white: #ffffff; --muted: rgba(255,255,255,0.62); --border: rgba(201,168,76,0.22);
+      --grad: linear-gradient(135deg,#c9a84c 0%,#f0d080 40%,#e8c060 70%,#c9a84c 100%);
+      --font-head: 'Marcellus', 'Playfair Display', serif;
+      --font-body: 'Inter', sans-serif;
+      --radius: 12px; --transition: 0.35s cubic-bezier(0.4,0,0.2,1);
+      --error: #ff6b6b; --success: #4caf93;
+    }
+    html { scroll-behavior: smooth; }
+    body { background: var(--bg); color: var(--white); font-family: var(--font-body); overflow-x: hidden; line-height: 1.6; }
+    img { max-width: 100%; display: block; }
+    a { text-decoration: none; color: inherit; transition: color var(--transition); }
+    
+    /* ===== HEADINGS & STRUCTURAL ===== */
+    h1, h2, h3, h4 { font-family: var(--font-head); font-weight: 400; line-height: 1.2; letter-spacing: 0.01em; }
+    ::-webkit-scrollbar { width: 6px; }
+    ::-webkit-scrollbar-track { background: var(--bg2); }
+    ::-webkit-scrollbar-thumb { background: var(--gold1); border-radius: 3px; }
+
+    /* ===== HEADER ===== */
+    #header { position: fixed; top: 0; left: 0; right: 0; z-index: 900; padding: 8px 5%; display: flex; align-items: center; justify-content: space-between; background: rgba(14, 36, 29, 0.95); backdrop-filter: blur(10px); border-bottom: 1px solid var(--border); }
+    nav { display: flex; gap: 34px; align-items: center; }
+    nav a { font-size: 0.84rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); position: relative; font-weight: 500; }
+    nav a:hover, nav a.active { color: var(--gold1); }
+    .nav-cta { background: var(--grad); color: var(--bg) !important; padding: 11px 26px; border-radius: 2px; font-weight: 600; font-size: 0.78rem; letter-spacing: 0.12em; border: 1px solid transparent; }
+    .nav-cta:hover { opacity: 0.88; transform: translateY(-1px); }
+    
+    .hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; padding: 4px; }
+    .hamburger span { display: block; width: 24px; height: 1.5px; background: var(--gold1); border-radius: 2px; transition: var(--transition); }
+    
+    .mob-nav { display: none; position: fixed; inset: 0; background: rgba(10, 28, 22, 0.99); z-index: 950; flex-direction: column; align-items: center; justify-content: center; gap: 30px; }
+    .mob-nav.open { display: flex; }
+    .mob-nav a { font-size: 1.3rem; font-family: var(--font-head); letter-spacing: 0.04em; }
+    .mob-nav .close-btn { position: absolute; top: 22px; right: 22px; font-size: 1.8rem; cursor: pointer; color: var(--gold1); background: none; border: none; }
+
+    /* ===== MAIN CONTENT LAYOUT ===== */
+    .main-container { max-width: 900px; margin: 140px auto 60px; padding: 0 5%; }
+    .hero-section { text-align: center; margin-bottom: 40px; border-bottom: 1px solid var(--border); padding-bottom: 20px; }
+    .hero-section h1 { font-size: clamp(2.2rem, 5vw, 3.5rem); margin-bottom: 10px; color: var(--gold2); }
+    .meta-date { font-size: 0.85rem; color: var(--gold1); letter-spacing: 0.1em; text-transform: uppercase; }
+    .intro-text { font-size: 1.1rem; color: rgba(255,255,255,0.85); margin-bottom: 40px; font-weight: 300; }
+
+    /* ===== TERMS CONTENT BOXES ===== */
+    .policy-card { background: var(--bg3); border: 1px solid var(--border); border-radius: var(--radius); padding: 30px; margin-bottom: 25px; }
+    .policy-card h2 { font-size: 1.5rem; margin-bottom: 15px; color: var(--gold1); border-bottom: 1px solid rgba(201,168,76,0.1); padding-bottom: 8px; }
+    .policy-card p { color: rgba(255,255,255,0.8); font-weight: 300; margin-bottom: 15px; text-align: justify; }
+    .policy-card p:last-child { margin-bottom: 0; }
+    .policy-card strong { color: var(--white); font-weight: 500; }
+    .policy-card highlight { color: var(--gold2); }
+
+    .consent-banner { text-align: center; padding: 25px; background: rgba(201,168,76,0.06); border: 1px solid var(--border); border-radius: var(--radius); color: var(--gold2); font-weight: 400; margin-top: 40px; line-height: 1.7; }
+
+    /* ===== GRAB OFFER SIDE BUTTON ===== */
+    #grab-offer-tab { position: fixed; right: 0; top: 50%; transform: translateY(-50%) rotate(180deg); z-index: 800; writing-mode: vertical-rl; text-orientation: mixed; }
+    #grab-offer-tab button { background: var(--grad); color: var(--bg); border: none; padding: 20px 14px; font-family: var(--font-head); font-size: 0.82rem; font-weight: 700; letter-spacing: 0.14em; cursor: pointer; border-radius: 0px 10px 10px 0px; box-shadow: -4px 0 20px rgba(201,168,76,0.35); position: relative; overflow: hidden; }
+    #grab-offer-tab button:hover { opacity: 0.9; }
+
+    /* ===== INQUIRY SIDE PANEL ===== */
+    #inquiry-panel { position: fixed; right: -420px; top: 0; width: 400px; height: 100vh; background: var(--bg2); border-left: 1px solid var(--border); z-index: 850; overflow-y: auto; transition: right 0.45s cubic-bezier(0.4,0,0.2,1); padding: 90px 28px; backdrop-filter: blur(10px); }
+    #inquiry-panel.open { right: 0; }
+    .inq-header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 28px; }
+    .inq-header h3 { font-family: var(--font-head); font-size: 1.4rem; }
+    .inq-header h3 span { background: var(--grad); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+    .close-inq { width: 34px; height: 34px; border: 1px solid var(--border); border-radius: 50%; display: flex; align-items: center; justify-content: center; cursor: pointer; background: none; color: var(--muted); font-size: 1.2rem; }
+    .close-inq:hover { border-color: var(--gold1); color: var(--gold1); }
+    .inq-form { display: flex; flex-direction: column; gap: 16px; }
+    .field-group { display: flex; flex-direction: column; gap: 6px; }
+    .field-group label { font-size: 0.74rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold1); }
+    .field-group input, .field-group textarea { background: rgba(255,255,255,0.05); border: 1px solid var(--border); border-radius: 8px; color: var(--white); padding: 12px 14px; font-family: var(--font-body); font-size: 0.9rem; outline: none; }
+    .field-group input:focus, .field-group textarea:focus { border-color: var(--gold1); box-shadow: 0 0 0 3px rgba(201,168,76,0.1); }
+    .inq-submit { background: var(--grad); color: var(--bg); border: none; padding: 15px; border-radius: 50px; font-family: var(--font-head); font-weight: 700; font-size: 0.95rem; cursor: pointer; margin-top: 6px; }
+    .inq-disclaimer { padding: 12px 14px; background: rgba(201,168,76,0.08); border: 1px solid var(--border); border-radius: 10px; font-size: 13px; color: var(--muted); }
+    .inq-disclaimer input { margin-right: 8px; accent-color: var(--gold1); }
+
+    /* ===== WHATSAPP ===== */
+    #whatsapp-btn { position: fixed; bottom: 28px; right: 28px; z-index: 850; width: 58px; height: 58px; background: #25D366; border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 6px 24px rgba(37,211,102,0.45); }
+    #whatsapp-btn svg { width: 30px; height: 30px; fill: #fff; }
+
+    /* ===== FOOTER ===== */
+    #footer { background: var(--bg2); border-top: 1px solid var(--border); padding: 70px 5% 30px; margin-top: 60px; }
+    .footer-grid { display: grid; grid-template-columns: 2fr repeat(3, 1fr); gap: 50px; max-width: 1200px; margin: 0 auto 50px; }
+    .footer-brand p { font-size: 0.9rem; color: var(--muted); line-height: 1.8; max-width: 330px; margin-top: 15px; font-weight: 300; }
+    .footer-col h5 { font-family: var(--font-head); font-size: 1rem; margin-bottom: 20px; color: var(--gold1); }
+    .footer-col ul { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+    .footer-col ul li a { font-size: 0.88rem; color: var(--muted); }
+    .footer-col ul li a:hover { color: var(--gold1); }
+    
+    .footer-bottom { max-width: 1200px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; padding-top: 28px; border-top: 1px solid var(--border); flex-wrap: wrap; gap: 16px; font-size: 0.8rem; color: var(--muted); }
+    .social-row { display: flex; gap: 12px; }
+    .social-btn { width: 38px; height: 38px; border: 1px solid var(--border); border-radius: 50%; display: flex; align-items: center; justify-content: center; }
+    .social-btn:hover { border-color: var(--gold1); background: rgba(201,168,76,0.1); }
+    .social-btn svg { width: 16px; height: 16px; fill: var(--muted); }
+    .social-btn:hover svg { fill: var(--gold1); }
+
+    /* ===== RESPONSIVE STYLES ===== */
+    @media (max-width: 1024px) {
+      .footer-grid { grid-template-columns: 1fr 1fr; gap: 40px; }
+    }
+    @media (max-width: 768px) {
+      nav { display: none; }
+      .hamburger { display: flex; }
+      .footer-grid { grid-template-columns: 1fr; gap: 30px; }
+      #inquiry-panel { width: 100%; right: -100%; }
+      #inquiry-panel.open { right: 0; }
+      .main-container { margin-top: 110px; }
+    }
+  </style>
+  
+  <!-- 4. BreadcrumbList Schema -->
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://thehanudharaa.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Terms and Conditions",
+      "item": "https://thehanudharaa.com/terms-and-conditions"
+    }
+  ]
+}
+</script>
+
+  <script src="assets/christmas-snow.js" defer></script>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header id="header">
+    <a href="https://thehanudharaa.com/" class="brand">
+      <img src="assets/img/Festive%20Hanudharaa%20Christmas%20Logo.png" alt="The HanuDharaa Logo" width="180">
+    </a>
+    <nav>
+      <a href="https://thehanudharaa.com/#about">About</a>
+      <a href="https://thehanudharaa.com/#shanghai">Shanghai Vision</a>
+      <a href="https://thehanudharaa.com/#companies">Industries</a>
+      <a href="https://thehanudharaa.com/#explore">Virtual Tour</a>
+      <a href="https://thehanudharaa.com/#amenities">Amenities</a>
+      <a href="https://thehanudharaa.com/#contact">Contact</a>
+      <a href="#footer" class="nav-cta">Invest Now</a>
+    </nav>
+    <div class="hamburger" id="hamBtn" aria-label="Open menu" onclick="toggleMobNav(true)">
+      <span></span><span></span><span></span>
+    </div>
+  </header>
+
+  <!-- MOBILE NAVIGATION -->
+  <div class="mob-nav" id="mobNav">
+    <button class="close-btn" id="closeNav" onclick="toggleMobNav(false)">&#10005;</button>
+    <a href="https://thehanudharaa.com/#about" onclick="toggleMobNav(false)">About</a>
+    <a href="https://thehanudharaa.com/#shanghai" onclick="toggleMobNav(false)">Shanghai Vision</a>
+    <a href="https://thehanudharaa.com/#companies" onclick="toggleMobNav(false)">Industries</a>
+    <a href="https://thehanudharaa.com/#explore" onclick="toggleMobNav(false)">Virtual Tour</a>
+    <a href="https://thehanudharaa.com/#amenities" onclick="toggleMobNav(false)">Amenities</a>
+    <a href="https://thehanudharaa.com/#contact" onclick="toggleMobNav(false)">Contact</a>
+    <a href="#footer" onclick="toggleMobNav(false)" style="background:var(--grad);color:var(--bg);padding:12px 32px;border-radius:2px;font-weight:700;font-size:0.95rem">Invest Now</a>
+  </div>
+
+  <!-- FLOATING ACTION BUTTONS -->
+  <div id="grab-offer-tab">
+    <button onclick="openInquiry()">&#10022; Grab the Offer &#10022;</button>
+  </div>
+
+<a href="https://wa.me/918586000300?text=Hello%2C%20I%20am%20interested%20in%20The%20HanuDharaa%20plots." id="whatsapp-btn" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+</a>>
+
+  <!-- SLIDE IN INQUIRY PANEL -->
+  <div id="inquiry-panel">
+    <div class="inq-header">
+      <span>Get <span>Exclusive</span> Offer</span>
+      <button class="close-inq" onclick="closeInquiry()">&#10005;</button>
+    </div>
+    <form class="inq-form" id="inqForm" novalidate>
+      <div class="field-group">
+        <label for="inqName">Full Name *</label>
+        <input type="text" id="inqName" placeholder="Your full name">
+      </div>
+      <div class="field-group">
+        <label for="inqEmail">Email Address *</label>
+        <input type="email" id="inqEmail" placeholder="your@email.com">
+      </div>
+      <div class="field-group">
+        <label for="inqPhone">Phone Number *</label>
+        <input type="tel" id="inqPhone" placeholder="+91 00000 00000" maxlength="10">
+      </div>
+      <div class="field-group">
+        <label for="inqMsg">Message</label>
+        <textarea id="inqMsg" placeholder="Tell us about your investment goals..."></textarea>
+      </div>
+      <div class="inq-disclaimer">
+        <label style="display: flex; align-items: flex-start;">
+          <input type="checkbox" id="inqConsent" checked>
+          <span>I authorize the team to contact me via Call, SMS, WhatsApp and Email regarding this project.</span>
+        </label>
+      </div>
+      <button type="submit" class="inq-submit">Submit Inquiry &rarr;</button>
+    </form>
+  </div>
+
+  <!-- MAIN TERMS & CONDITIONS CONTENT -->
+  <main class="main-container">
+    <section class="hero-section">
+      <h1>Terms &amp; Conditions</h1>
+      <div class="meta-date">Last Updated: June 2026</div>
+    </section>
+
+    <p class="intro-text">
+      Thank you for visiting <a href="https://thehanudharaa.com" style="color: var(--gold2); text-decoration: underline;">https://thehanudharaa.com</a>. Please read the following legal frameworks, disclaimers, and terms carefully before using or interacting with our digital platform.
+    </p>
+
+    <div class="policy-card">
+      <h2>1. Informational Purpose Only</h2>
+      <p>
+        The content including brochures, floor plans, layouts, pricing, and marketing collateral displayed on this website are solely for informational purposes and <strong>do not constitute an offer or solicitation</strong> of sales. Any disclosure, copying, distribution, or reliance on this material without explicit written approval is strictly prohibited.
+      </p>
+    </div>
+
+    <div class="policy-card">
+      <h2>2. Artistic Impressions &amp; Imagery</h2>
+      <p>
+        All visuals, 3D renderings, walkthrough videos, and illustrations are artistic impressions or schematic representations meant only for reference and may not reflect the precise architectural metrics of the actual product. Furniture, interior decor, fittings, and landscape accessories shown are mockups and are not included with the standard asset unit.
+      </p>
+    </div>
+
+    <div class="policy-card">
+      <h2>3. Regulatory &amp; Contractual Framework</h2>
+      <p>
+        This material does not constitute any component of a formal contractual agreement. All property details, development timelines, and bookings are subject to final contracts and are dynamically governed by the mandates of the <strong>Real Estate (Regulation and Development) Act, 2016 (RERA)</strong>.
+      </p>
+    </div>
+
+    <div class="policy-card">
+      <h2>4. Limitation of Liability</h2>
+      <p>
+        Nothing on this website should be construed as advertising or an active offer for sale. The company, its directors, developers, and field representatives shall not be held liable for any direct or consequential transactional action taken by users based completely on the information compiled here. 
+      </p>
+      <p>
+        Users are strongly advised not to rely on any pricing or layout calculations until official infrastructure updates and physical property audits are formally completed.
+      </p>
+    </div>
+
+    <div class="consent-banner">
+      <strong>Communication Consent (DND Override):</strong><br>
+      By submitting your personal details through our inquiry forms or email links, you provide express consent to being contacted by our sales and customer care teams via <strong>Call, SMS, Email, or WhatsApp</strong>, even if your contact number is registered under national <strong>DND (Do Not Disturb)</strong> or NDNC registries.
+    </div>
+  </main>
+
+<!-- ===== FOOTER ===== -->
+<footer id="footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a href="https://thehanudharaa.com/" class="brand" rel="noreferrer">
+        <img src="assets/img/Festive%20Hanudharaa%20Christmas%20Logo.png" alt="The Hanudharaa Logo" width="180">
+      </a>
+      <p>Gated plots in Kotda, Dholera — inside the region many call India's Shanghai. Near Dholera SIR, the highway, and the airport zone.</p>
+      <div class="social-row" style="margin-top:20px">
+        <a href="https://www.facebook.com/TheHanuDharaa" class="social-btn" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+        <a href="https://www.instagram.com/thehanudharaaofficial" class="social-btn" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7.75 2C4.57 2 2 4.57 2 7.75v8.5C2 19.43 4.57 22 7.75 22h8.5C19.43 22 22 19.43 22 16.25v-8.5C22 4.57 19.43 2 16.25 2h-8.5zm0 2h8.5C18.33 4 20 5.67 20 7.75v8.5C20 18.33 18.33 20 16.25 20h-8.5C5.67 20 4 18.33 4 16.25v-8.5C4 5.67 5.67 4 7.75 4zm9.25 1a1.25 1.25 0 1 0 0 2.5A1.25 1.25 0 0 0 17 5zm-5 1A6 6 0 1 0 18 12a6 6 0 0 0-6-6zm0 2A4 4 0 1 1 8 12a4 4 0 0 1 4-4z"/></svg></a>
+        <a href="https://www.linkedin.com/company/the-hanudhara/" class="social-btn" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg></a>
+        <a href="https://in.pinterest.com/thehanudharaa/" class="social-btn" aria-label="Pinterest"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12c0 4.24 2.64 7.86 6.36 9.32-.09-.79-.17-2.01.03-2.88.18-.79 1.16-5.03 1.16-5.03s-.3-.6-.3-1.48c0-1.39.81-2.43 1.82-2.43.86 0 1.27.64 1.27 1.41 0 .86-.55 2.15-.83 3.35-.24 1 .5 1.81 1.48 1.81 1.77 0 3.13-1.87 3.13-4.57 0-2.39-1.72-4.06-4.18-4.06-2.85 0-4.52 2.14-4.52 4.35 0 .86.33 1.78.75 2.28.08.09.09.17.07.27-.08.3-.25.95-.28 1.08-.05.17-.15.21-.35.13-1.29-.6-2.09-2.47-2.09-3.98 0-3.24 2.35-6.21 6.78-6.21 3.56 0 6.33 2.54 6.33 5.93 0 3.54-2.23 6.39-5.32 6.39-1.04 0-2.02-.54-2.35-1.18l-.64 2.43c-.23.89-.86 2-1.28 2.68.96.3 1.97.47 3.03.47 5.52 0 10-4.48 10-10S17.52 2 12 2z"/></svg></a>
+        <a href="https://x.com/TheHanuDharaa" class="social-btn" aria-label="X"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.901 1H22.58l-8.04 9.19L24 23h-7.406l-5.8-7.584L4.16 23H.48l8.6-9.832L0 1h7.594l5.243 6.932L18.901 1zM17.61 20.77h2.048L6.48 3.113H4.28L17.61 20.77z"/></svg></a>
+
+      </div>
+    </div>
+    <div class="footer-col">
+      <h5>Explore</h5>
+      <ul>
+        <li><a href="#about">About The Hanudharaa</a></li>
+        <li><a href="#shanghai">Shanghai Vision</a></li>
+        <li><a href="#companies">Industries</a></li>
+        <li><a href="#explore">Virtual Tour</a></li>
+        <li><a href="#amenities">Amenities</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5>Other</h5>
+      <ul>
+        <!--<li><a href="#">Plots from 113 sq yds</a></li>-->
+
+        <!--<li><a href="#">NRI Investment</a></li>-->
+        <!--<li><a href="#">Payment Plans</a></li>-->
+        <!--<li><a href="">Documented Clear Plots</a></li>-->
+        <li><a href="/terms-and-conditions">Terms and Conditions</a></li>
+         <li><a href="/privacy-policy">Privacy Policy</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5>Contact</h5>
+      <ul>
+        <li><a href="tel:+918586000300">+91 8586 000 300</a></li>
+        <li><a href="mailto:info@thehanudharaa.com">info@thehanudharaa.com</a></li>
+        <li><a href="https://maps.app.goo.gl/B4c3Wxvh8QwHX3ji6" target="_blank">Corporate Office: G-192 Sector 63 Noida Uttar Pradesh 201301</a></li>
+        <li><a href="https://maps.app.goo.gl/ksvofdhotA2wc7uR7" target="_blank">Site Address: The Hanudharaa, Kotda, Dholera, Ahmedabad District, Gujarat – 382455</a></li>
+       
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy;2026 <a href="https://thehanudharaa.com/">The Hanudharaa.</a> All rights reserved.</p>
+    <p style="color:var(--muted);font-size:0.78rem;max-width:560px;text-align:right">The Shanghai comparison describes a shared development model — not a guarantee of identical results.</p>
+  </div>
+</footer>
+
+  <!-- SCRIPTING PANEL TOGGLES -->
+  <script>
+    function openInquiry() {
+      document.getElementById('inquiry-panel').classList.add('open');
+    }
+    function closeInquiry() {
+      document.getElementById('inquiry-panel').classList.remove('open');
+    }
+    function toggleMobNav(isOpen) {
+      const nav = document.getElementById('mobNav');
+      if(isOpen) nav.classList.add('open');
+      else nav.classList.remove('open');
+    }
+  </script>
+</body>
+</html>
