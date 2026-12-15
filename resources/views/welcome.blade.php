@@ -1288,7 +1288,7 @@ function submitContactForm(e) {
     });
 }
 const observer=new IntersectionObserver((entries)=>{ entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');observer.unobserve(e.target)}}); },{threshold:0.12});
-document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+document.querySelectorAll('.reveal').forEach(el=>{observer.observe(el);const r=el.getBoundingClientRect();if(r.top<window.innerHeight&&r.bottom>0)el.classList.add('visible');});
 function switchTab(index){
     const track=document.getElementById('exploreTrack');
     if(!track)return;
@@ -1390,7 +1390,7 @@ document.addEventListener('DOMContentLoaded', function () {
                 if (entry.isIntersecting) { entry.target.classList.add('visible'); obs.unobserve(entry.target); }
             });
         }, { threshold: 0.12 });
-        document.querySelectorAll('.reveal').forEach(function (el) { obs.observe(el); });
+        document.querySelectorAll('.reveal').forEach(function (el) { obs.observe(el); const r=el.getBoundingClientRect(); if(r.top<window.innerHeight&&r.bottom>0)el.classList.add('visible'); });
     }
     wireReadMore('growthRmBtn', 'growthRmContent');
     wireAccordion('.growth-acc-head');
