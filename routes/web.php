@@ -1,26 +1,25 @@
 <?php
 
 use Illuminate\Support\Facades\Route;
-use App\Http\Controllers\PageController;
-use App\Http\Controllers\InquiryController;
+use App\Http\Controllers\HomeController;
+use App\Http\Controllers\ContactController;
+use App\Http\Controllers\BlogController;
 
 /*
 |--------------------------------------------------------------------------
 | Web Routes
 |--------------------------------------------------------------------------
-|
-| Here is where you can register web routes for your application. These
-| routes are loaded by the RouteServiceProvider and all of them will
-| be assigned to the "web" middleware group. Make something great!
-|
 */
 
-Route::get('/', [PageController::class, 'home'])->name('home');
-Route::get('/terms-and-conditions', [PageController::class, 'terms'])->name('terms');
-Route::get('/privacy-policy', [PageController::class, 'privacy'])->name('privacy');
-Route::get('/disclaimer', [PageController::class, 'disclaimer'])->name('disclaimer');
-Route::get('/contact', [PageController::class, 'contact'])->name('contact');
-Route::post('/inquiry', [InquiryController::class, 'submit'])->name('inquiry.submit');
+Route::get('/', [HomeController::class, 'index'])->name('home');
+Route::get('/terms-and-conditions', [HomeController::class, 'terms'])->name('terms');
+Route::get('/privacy-policy', [HomeController::class, 'privacy'])->name('privacy');
+Route::get('/disclaimer', [HomeController::class, 'disclaimer'])->name('disclaimer');
+Route::get('/contact', [HomeController::class, 'contact'])->name('contact');
+Route::post('/contact/submit', [ContactController::class, 'submit'])->name('contact.submit');
+
+Route::get('/blog', [BlogController::class, 'index'])->name('blog.index');
+Route::get('/blog/{post}', [BlogController::class, 'show'])->name('blog.show');
 
 Route::get('/sitemap.xml', function () {
     return response()->file(public_path('sitemap.xml'));
